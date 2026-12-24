@@ -1,9 +1,46 @@
+
+/*
+ * kebutuhan import
+*/
+import styles from "@/design/halaman_beranda.module.css";
+
+
 export default function Section_Identitas() {
     return (
-        <section>
-            <h1>
-                SECTION IDENTITAS
-            </h1>
+        <section className={styles.section_about__viewport}>
+            
+            <div className={styles.section_about__container}>
+                
+                <div className={styles.section_about__content}>
+                    
+                    <div className={styles.all_section__headline}>
+                        <p className={styles.all_section__headline_text}>
+                            TENTANG KAMI
+                        </p>
+                        <span className={styles.all_section__accent_line} aria-hidden="true" />
+                    </div>
+                    
+                    <h2 className={styles.section_about__title}>
+                        Dari goresan pertama di kertas hingga ruang hidup bersama cahaya dan waktu
+                    </h2>
+                    <p className={styles.section_about__desc}>
+                        Merancang dan membangun selalu berjalan di satu alur yang sama. Kami mengawal arsitektur, 
+                        interior, hingga pengerjaan lapangan, supaya ruang yang akhirnya Anda huni terasa seutuh rencana awal.
+                    </p>
+                    <a className={styles.section_about__cta}>
+                        <span>
+                            Tentang Kami
+                        </span>
+                    </a>
+
+                </div>
+
+                <div className={styles.section_about__media}>
+                    <img src="/identitas_pic/pic_1.png" />
+                </div>
+
+            </div>
+
         </section>
     )
 }

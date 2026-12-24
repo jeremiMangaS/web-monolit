@@ -6,17 +6,8 @@
 import styles from "@/design/halaman_beranda.module.css";
 // bawaan next
 import { useEffect, useState } from "react";
-import { Manrope } from "next/font/google";
 
-/*
- * untuk font : manrope
-*/
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-manrope",
-  display: "swap",
-});
+
 
 /*
  * informasi untuk setiap slide, berupa alamat gambar dan alternative nya 
@@ -45,10 +36,10 @@ function get_next(current_index : number, total_index : number) : {next_index : 
 }
 
 export const hero_slide_list = [
-    { img_src: "/hero_1.png", img_alt: "Hunian modern dengan pencahayaan hangat" },
-    { img_src: "/hero_2.png", img_alt: "Ruang tamu minimalis berbahan kayu" },
-    { img_src: "/hero_3.png", img_alt: "Fasad rumah tropis kontemporer" },
-    { img_src: "/hero_4.png", img_alt: "Fasad rumah tropis kontemporer" },
+    { img_src: "/hero_pic/hero_1.png", img_alt: "" },
+    { img_src: "/hero_pic/hero_2.png", img_alt: "" },
+    { img_src: "/hero_pic/hero_3.png", img_alt: "" },
+    { img_src: "/hero_pic/hero_4.png", img_alt: "" },
 ];
 
 /*
@@ -109,10 +100,10 @@ export default function Section_Hero({hero_slides, interval_slide = 1500} : hero
             </div>
 
             <div className={styles.section_hero__content}>
-                <h1 className={`${styles.section_hero__title} ${manrope.className}`}>
+                <h1 className={styles.section_hero__title}>
                     KOKOH DI STRUKTUR <br /> HANGAT DITINGGALI
                 </h1>
-                <p className={`${styles.section_hero__desc} ${manrope.className}`}>
+                <p className={styles.section_hero__desc}>
                     Studio arsitektur & rancang bangun, dari konsep hingga serah terima
                 </p>
             </div>

@@ -1,9 +1,93 @@
+/*
+ * kebutuhan import
+*/
+import styles from "@/design/halaman_beranda.module.css";
+
+
+
 export default function Section_Karya() {
     return (
-        <section>
-            <h1>
-                SECTION KARYA
-            </h1>
+        <section className={styles.section_work__viewport}>
+            
+            <div className={styles.section_work__container}>
+                
+                <div className={styles.section_work__header}>
+                    
+                    <div className={styles.all_section__headline}>
+                        <p className={styles.all_section__headline_text}>
+                            KARYA KAMI
+                        </p>
+                        <span className={styles.all_section__accent_line} aria-hidden="true" ></span>
+                    </div>
+
+                    <div className={styles.section_work__header_row}>
+                        <h2 className={styles.section_work__title}>
+                            Beberapa ruang yang telah kami rancang dan bangun
+                        </h2>
+                        <a className={styles.section_work__cta}>
+                            Lihat Semua Karya Kami
+                        </a>
+                    </div>
+
+                </div>
+
+                <div className={styles.section_work__grid}>
+                    
+                    <article className={`${styles.section_work__card} ${styles.section_work__card_featured}`}>
+                        <div className={styles.section_work__media}>
+                            {}
+                        </div>
+                        <div className={styles.section_work__meta_group}>
+                            <h3 className={styles.section_work__card_title}>
+                                Rumah Taman Kolam
+                            </h3>
+                            <p className={styles.section_work__card_desc}>
+                                Hunian tropiis yang menyatu dengan alam
+                            </p>
+                            <p className={styles.section_work__card_tag}>
+                                RUMAH TINGGAL — JAKARTA
+                            </p>
+                        </div>
+                    </article>
+
+                    <article className={styles.section_work__card}>
+                        <div className={styles.section_work__media}>
+                            {}
+                        </div>
+                        <div className={styles.section_work__meta_group}>
+                            <h3 className={styles.section_work__card_title}>
+                                Rumah Taman Kolam
+                            </h3>
+                            <p className={styles.section_work__card_desc}>
+                                Hunian tropiis yang menyatu dengan alam
+                            </p>
+                            <p className={styles.section_work__card_tag}>
+                                RUMAH TINGGAL — JAKARTA
+                            </p>
+                        </div>
+                    </article>
+
+                    <article className={styles.section_work__card}>
+                        <div className={styles.section_work__media}>
+                            {}
+                        </div>
+                        <div className={styles.section_work__meta_group }>
+                            <h3 className={styles.section_work__card_title}>
+                                Rumah Taman Kolam
+                            </h3>
+                            <p className={styles.section_work__card_desc}>
+                                Hunian tropiis yang menyatu dengan alam
+                            </p>
+                            <p className={styles.section_work__card_tag}>
+                                RUMAH TINGGAL — JAKARTA
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
     )
 }

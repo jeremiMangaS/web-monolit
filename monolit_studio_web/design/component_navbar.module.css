@@ -1,0 +1,152 @@
+.component_navbar__header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    background: linear-gradient(
+        to bottom,
+        rgba(18, 19, 20, 0.2),
+        rgba(18, 19, 20, 0.2)
+    );
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.component_navbar__viewport {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 28px;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-sizing: border-box;
+}
+
+/* Brand kiri */
+.component_navbar__brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-decoration: none;
+    color: #f4f3ef;
+    flex-shrink: 0;
+}
+
+.component_navbar__logo_title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 0.34em;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.component_navbar__divider {
+    display: inline-block;
+    width: 1px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.32);
+}
+
+.component_navbar__tagline {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    line-height: 1.45;
+    text-transform: uppercase;
+    color: rgba(244, 243, 239, 0.88);
+    max-width: 190px;
+}
+
+/* Navigasi kanan */
+.component_navbar__nav {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.component_navbar__menu_list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.component_navbar__menu_item {
+    position: relative;
+}
+
+.component_navbar__menu_link {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: rgba(244, 243, 239, 0.92);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.component_navbar__menu_link:hover {
+    color: #ffffff;
+}
+
+.component_navbar__menu_link_active {
+    color: #ffffff;
+}
+
+.component_navbar__menu_link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background-color: #7c4a32;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 220ms ease;
+}
+
+.component_navbar__menu_link_active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background-color: #c67c4e;
+    transform: scaleX(1);
+}
+
+.component_navbar__cta_button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    background-color: #7c4a32;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border-radius: 2px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.component_navbar__cta_button:hover {
+    background-color: #663c28;
+}
+
+.component_navbar__cta_button:active {
+    transform: translateY(1px);
+}

@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/_sections/halaman_beranda/section_mitra"  ],
   "exclude": ["node_modules"]
 }

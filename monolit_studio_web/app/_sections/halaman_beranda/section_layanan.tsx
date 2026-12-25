@@ -1,7 +1,14 @@
 "use client";
 
-import { useState } from "react";
+/*
+ * kebutuhan import 
+*/
 import styles from "@/design/halaman_beranda.module.css";
+import { CTA_Link_Button } from "@/component/component_button";
+import { Component_Long_Arrow } from "@/component/component_arrow";
+// bawaan next/react
+import { useState } from "react";
+
 
 /*
  * list berisi objek layanan untuk ditampilkan
@@ -88,10 +95,20 @@ export default function Section_Layanan() {
                         <p className={styles.section_services__detail_desc}>
                             {active_layanan.desc}
                         </p>
-                        <a href={active_layanan.href} className={styles.section_services__cta}>
+                        {/* <a href={active_layanan.href} className={styles.section_services__cta}>
                             <span>Jelajahi layanan</span>
                             <span aria-hidden="true">↗</span>
-                        </a>
+                        </a> */}
+
+                        <CTA_Link_Button
+                            href={active_layanan.href}
+                            className={styles.section_services__cta}
+                            variant="type_2"
+                            // icon={<Component_Long_Arrow />}
+                        >
+                            Jelajahi Layanan
+                        </CTA_Link_Button>
+
                     </div>
                 </div>
             </div>

@@ -26,9 +26,9 @@ export function Component_Long_Arrow(props : SVGProps<SVGSVGElement>) {
             <path
                 d="M2 12H58M47 3L59 12L47 21"
                 stroke="currentColor"
-                stroke-width="3.2"
-                stroke-linecap="butt"
-                stroke-linejoin="miter"
+                strokeWidth="1.5"
+                strokeLinecap="butt"
+                strokeLinejoin="miter"
                 stroke-miterlimit="10"
             />
         </svg>
@@ -52,15 +52,15 @@ export function Component_Circle_Arrow(props : SVGProps<SVGSVGElement>) {
                 cy="12" 
                 r="9.5" 
                 stroke="currentColor" 
-                stroke-width="0.75" 
+                strokeWidth="0.75" 
             />
         
             <path 
                 d="M8 12H15.5M12.5 9L15.7 12L12.5 15" 
                 stroke="currentColor" 
-                stroke-width="0.75" 
-                stroke-linecap="round" 
-                stroke-linejoin="round" 
+                strokeWidth="0.75" 
+                strokeLinecap="round" 
+                strokeLinejoin="round" 
             />
 
         </svg>

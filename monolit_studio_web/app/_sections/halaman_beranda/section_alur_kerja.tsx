@@ -1,7 +1,12 @@
 "use client";
 
-import { useState } from "react";
+/*
+ * kebutuhan import
+*/
 import styles from "@/design/halaman_beranda.module.css";
+import { CTA_Link_Button } from "@/component/component_button";
+// bawaan next/react
+import { useState } from "react";
 
 const PROSES = [
     {
@@ -96,10 +101,19 @@ export default function Section_Alur_Kerja() {
                         <span className={styles.section_process__accent_line} aria-hidden="true" />
                         <h3 className={styles.section_process__detail_title}>{current.title}</h3>
                         <p className={styles.section_process__detail_desc}>{current.desc}</p>
-                        <a href={current.href} className={styles.section_process__cta}>
+                        
+                        {/* <a href={current.href} className={styles.section_process__cta}>
                             <span>Pelajari proses kami</span>
                             <span aria-hidden="true">↗</span>
-                        </a>
+                        </a> */}
+
+                        <CTA_Link_Button
+                            href={current.href}
+                            className={styles.section_process__cta}
+                            variant="type_2"
+                        >
+                            Pelajari proses kami
+                        </CTA_Link_Button>
                     </div>
                 </div>
             </div>

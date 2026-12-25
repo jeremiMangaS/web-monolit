@@ -26,7 +26,10 @@ export default function Section_CTA() {
                     {/* <button className={styles.section_cta__btn} type="button">
                         Diskusikan Proyek
                     </button> */}
-                    <CTA_Link_Button>
+                    <CTA_Link_Button
+                        href=""
+                        variant="type_1"
+                    >
                         Diskusikan Proyek
                     </CTA_Link_Button>
                 </div>

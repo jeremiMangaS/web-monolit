@@ -2,6 +2,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import { CTA_Link_Button } from "@/component/component_button";
 
 
 
@@ -24,9 +25,19 @@ export default function Section_Karya() {
                         <h2 className={styles.section_work__title}>
                             Beberapa ruang yang telah kami rancang dan bangun
                         </h2>
-                        <a className={styles.section_work__cta}>
+
+                        {/* <a className={styles.section_work__cta}>
                             Lihat Semua Karya Kami
-                        </a>
+                        </a> */}
+
+                        <CTA_Link_Button
+                            href=""
+                            variant="type_2"
+                            className={styles.section_work__cta}
+                        >
+                            Lihat Semua Karya Kami
+                        </CTA_Link_Button>
+
                     </div>
 
                 </div>

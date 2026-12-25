@@ -1,34 +1,28 @@
-/*
- * bagian cta button link\
-*/
-
 .cta_button_link {
     display: inline-flex;
     align-items: center;
-    justify-content: center;    
-    background-color: #7c4a32;
-    color: #f4f1ea;
+    justify-content: center;
+    gap: 0.65rem;
     font-weight: 500;
     letter-spacing: 0.02em;
     text-decoration: none;
-    border-radius: 2px;
     white-space: nowrap;
     cursor: pointer;
     margin: 0;
-    transition: background-color 0.2s ease, transform 0.15s ease;
+    transition: color 250ms ease, background-color 250ms ease, border-color 250ms ease, transform 150ms ease;
 }
 
-.cta_button_link:hover {
+/* 
+ *Type 1 
+*/
+.cta_button_link__type_1 {
+    background-color: #7c4a32;
+    color: #f4f1ea;
+    border-radius: 2px;
+}
+
+.cta_button_link__type_1:hover {
     background-color: #663c28;
-}
-
-.cta_button_link:active {
-    transform: translateY(1px);
-}
-
-.cta_button_link:focus-visible {
-    outline: 2px solid #f4f1ea;
-    outline-offset: 3px;
 }
 
 .cta_button_link__sm {
@@ -39,4 +33,36 @@
 .cta_button_link__md {
     padding: 14px 28px;
     font-size: 1rem;
+}
+
+/* Type 2: underline (gaya services) */
+.cta_button_link__type_2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid #c87b4b;
+    background-color: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    border-radius: 0;
+    transition: color 250ms ease, border-color 250ms ease;
+}
+
+.cta_button_link__type_2:hover {
+    color: #c87b4b;
+    border-bottom-color: #ffffff;
+}
+
+.cta_button__icon {
+    display: inline-flex;
+    align-items: center;
+    transition: transform 250ms ease;
+}
+
+.cta_button__icon svg {
+    width: 36px;
+    height: auto;
 }

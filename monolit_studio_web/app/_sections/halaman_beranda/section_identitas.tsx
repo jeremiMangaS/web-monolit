@@ -3,6 +3,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import { CTA_Link_Button } from "@/component/component_button";
 
 
 export default function Section_Identitas() {
@@ -27,11 +28,20 @@ export default function Section_Identitas() {
                         Merancang dan membangun selalu berjalan di satu alur yang sama. Kami mengawal arsitektur, 
                         interior, hingga pengerjaan lapangan, supaya ruang yang akhirnya Anda huni terasa seutuh rencana awal.
                     </p>
-                    <a className={styles.section_about__cta}>
+
+                    {/* <a className={styles.section_about__cta}>
                         <span>
                             Tentang Kami
                         </span>
-                    </a>
+                    </a> */}
+
+                    <CTA_Link_Button
+                        href=""
+                        variant="type_2"
+                        className={styles.section_about__cta}
+                    >
+                        Tentang Kami
+                    </CTA_Link_Button>
 
                 </div>
 

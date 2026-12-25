@@ -36,7 +36,7 @@ export default function Section_Identitas() {
                 </div>
 
                 <div className={styles.section_about__media}>
-                    <img src="/identitas_pic/pic_1.png" />
+                    <img src="/identitas_pic/pic_1.png" className={styles.section_about__image} />
                 </div>
 
             </div>

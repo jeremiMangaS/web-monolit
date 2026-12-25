@@ -3,6 +3,7 @@
 */
 import "@/design/globals.css";
 import Component_Navbar from "@/component/component_navbar";
+import Component_Footer from "@/component/component_footer";
 // bawaan next
 import React from "react";
 import { Manrope } from "next/font/google";
@@ -10,7 +11,7 @@ import { Manrope } from "next/font/google";
 /*
  * untuk font : manrope
 */
-const manrope = Manrope({
+const manrope = Manrope({ 
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-manrope",
@@ -24,6 +25,7 @@ export default function dashboard_layout(
         <body className={manrope.className} >
           <Component_Navbar />
           <main>{children}</main>
+          <Component_Footer />
         </body>
       </html>
     )

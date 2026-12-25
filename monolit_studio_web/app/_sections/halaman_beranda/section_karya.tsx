@@ -35,7 +35,7 @@ export default function Section_Karya() {
                     
                     <article className={`${styles.section_work__card} ${styles.section_work__card_featured}`}>
                         <div className={styles.section_work__media}>
-                            <img src="/other_pic/karya_1.png" />
+                            <img src="/other_pic/karya_1.png" className={styles.section_work__image} />
                         </div>
                         <div className={styles.section_work__meta_group}>
                             <h3 className={styles.section_work__card_title}>
@@ -52,7 +52,7 @@ export default function Section_Karya() {
 
                     <article className={styles.section_work__card}>
                         <div className={styles.section_work__media}>
-                            <img src="/other_pic/karya_2.png" />
+                            <img src="/other_pic/karya_2.png" className={styles.section_work__image} />
                         </div>
                         <div className={styles.section_work__meta_group}>
                             <h3 className={styles.section_work__card_title}>
@@ -69,7 +69,7 @@ export default function Section_Karya() {
 
                     <article className={styles.section_work__card}>
                         <div className={styles.section_work__media}>
-                            <img src="/other_pic/karya_3.png" />
+                            <img src="/other_pic/karya_3.png" className={styles.section_work__image} />
                         </div>
                         <div className={styles.section_work__meta_group }>
                             <h3 className={styles.section_work__card_title}>

@@ -4,6 +4,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import { Component_Circle_Arrow } from "@/component/component_arrow";
 // bawaan next
 import { useState } from "react";
 
@@ -107,11 +108,12 @@ export default function Section_Cerita_Klien() {
                         <div className={styles.section_story__controls}>
 
                             {/* tombol sebelumnya */}
-                            <button
-                                type="button"
-                                onClick={handle_prev_story}
-
-                            >Sebelumnya</button>
+                            <Component_Circle_Arrow 
+                                type="button" 
+                                onClick={handle_prev_story} 
+                                style={{transform : "rotate(180deg)"}}
+                                className={styles.section_story__arrow_btn} 
+                            />
 
                             {/* dots */}
                             <div className={styles.section_story__dots} role="tablist">
@@ -135,11 +137,12 @@ export default function Section_Cerita_Klien() {
                             </div>
 
                             {/* tombol selanjutnya */}
-                            <button
+                            <Component_Circle_Arrow 
                                 type="button"
                                 onClick={handle_next_story}
-                                
-                            >Selanjutnya</button>
+                                className={styles.section_story__arrow_btn}
+                            />
+
                         </div>
 
                     </div>

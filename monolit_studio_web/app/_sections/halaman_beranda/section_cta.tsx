@@ -2,6 +2,7 @@
  * kebutuhan import
 */ 
 import styles from "@/design/halaman_beranda.module.css";
+import { CTA_Link_Button } from "@/component/component_button";
 
 
 export default function Section_CTA() {
@@ -22,9 +23,12 @@ export default function Section_CTA() {
                     <h2 className={styles.section_cta__title}>
                         Sudah ada lahan atau masih sebatas gagasan awal?
                     </h2>
-                    <button className={styles.section_cta__btn} type="button">
+                    {/* <button className={styles.section_cta__btn} type="button">
                         Diskusikan Proyek
-                    </button>
+                    </button> */}
+                    <CTA_Link_Button>
+                        Diskusikan Proyek
+                    </CTA_Link_Button>
                 </div>
             </div>
 

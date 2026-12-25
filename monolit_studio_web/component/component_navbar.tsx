@@ -4,6 +4,7 @@
  * kebutuhan import
 */
 import styles from "@/design/component_navbar.module.css";
+import { CTA_Link_Button } from "./component_button";
 // bawaan next
 import Link from "next/link";
 import { useState } from "react";
@@ -63,12 +64,16 @@ export default function Component_Navbar(){
                         }
                     </ul>
                     
-                    <a 
+                    {/* <a 
                         className={styles.component_navbar__cta_button}
                         onClick={() => handle_nav_id("kontak")}
                     >
                         Hubungi Kami
-                    </a>
+                    </a> */}
+
+                    <CTA_Link_Button>
+                        Hubungi Kami
+                    </CTA_Link_Button>
                 </nav>
                 
             </section>

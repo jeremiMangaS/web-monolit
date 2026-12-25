@@ -1,0 +1,146 @@
+.component_footer__viewport {
+    width: 100%;
+    background-color: #111213;
+    color: #f4f1ea;
+    padding: clamp(5rem, 9vw, 8.5rem) clamp(2rem, 4vw, 3.5rem) clamp(2.5rem, 4vw, 3.5rem);
+    box-sizing: border-box;
+}
+
+.component_footer__container {
+    width: 100%;
+    max-width: 1360px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(4.5rem, 8vw, 7rem);
+}
+
+/* Baris atas: brand lega di kiri, 3 kolom info di kanan */
+.component_footer__top_grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 1.35fr) repeat(3, minmax(0, 0.72fr));
+    gap: clamp(2.5rem, 4.5vw, 4.5rem);
+    align-items: start;
+}
+
+.component_footer__brand_block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.35rem;
+    padding-right: clamp(1rem, 3vw, 3.5rem);
+}
+
+.component_footer__logo_row {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+}
+
+.component_footer__logo_mark {
+    width: 2.6rem;
+    height: 2.6rem;
+    border: 1px solid rgba(244, 241, 234, 0.45);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    letter-spacing: 0.14em;
+    color: #f4f1ea;
+    flex-shrink: 0;
+}
+
+.component_footer__brand_name {
+    margin: 0;
+    font-size: clamp(1.85rem, 2.8vw, 2.55rem);
+    font-weight: 400;
+    letter-spacing: 0.34em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: #f4f1ea;
+}
+
+.component_footer__brand_desc {
+    margin: 0;
+    max-width: 26rem;
+    font-size: clamp(1rem, 1.2vw, 1.15rem);
+    line-height: 1.75;
+    color: rgba(244, 241, 234, 0.72);
+}
+
+/* Kolom informasi */
+.component_footer__column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.component_footer__column_title {
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(244, 241, 234, 0.56);
+}
+
+.component_footer__column_text {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.7;
+    color: rgba(244, 241, 234, 0.88);
+}
+
+.component_footer__link_list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.component_footer__link_item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: fit-content;
+    font-size: 0.98rem;
+    line-height: 1.5;
+    color: rgba(244, 241, 234, 0.88);
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 200ms ease;
+}
+
+.component_footer__link_item:hover {
+    color: #ffffff;
+}
+
+.component_footer__link_accent {
+    color: #c67c4e;
+}
+
+.component_footer__link_accent:hover {
+    color: #df9668;
+}
+
+.component_footer__arrow {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+
+.component_footer__bottom_bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: -3rem;
+}
+
+.component_footer__copyright {
+    margin: 0;
+    font-size: 0.88rem;
+    color: rgba(244, 241, 234, 0.52);
+}

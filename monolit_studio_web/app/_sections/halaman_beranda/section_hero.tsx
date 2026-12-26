@@ -4,6 +4,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import global_style from "@/design/global.module.css"
 // bawaan next
 import { useEffect, useState } from "react";
 
@@ -92,7 +93,7 @@ export default function Section_Hero({hero_slides, interval_slide = 1500} : hero
                             <img
                                 src={slide.img_src}
                                 alt={slide.img_alt}
-                                className={styles.section_hero__image}
+                                className={global_style.all_section__image}
                             />
                         </div>
                     ))}

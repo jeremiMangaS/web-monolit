@@ -4,10 +4,61 @@
  * desain murni pada kombinasi CSS eksternal saja
 */
 
+/* ini bawaaan */
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
+
+:root {
+    /*
+     * palette
+     * warna yang tersedia untuk digunaakn
+    */
+    --color-putih : #ffffff;
+    --color-putih-lembut : #fefefe;
+    --color-putih-gading : #f4f1ea;
+    --color-coklat-tua : #7C4A32;
+    --color-coklat-karamel : #C87B4B;
+    --color-hitam-pekat-arang : #111213;
+    --color-hitam-hangat-arang : #171614;
+    --color-hitam-hangat-arang-transparent : #171614c7;
+    --color-putih-gading-pucat : #f4f1ea9e;
+    --color-abu-abu-arang_hangat : #55534f;
+    --color-abu-abu-muda-hangat : #d3d1cb;
+    --color-krem-pasir-hangat : #d7c7b9;
+    --color-abu-abu-sedang-hangat : #787672;
+    --color-putih-abu-abu-hangat : #e9e7e3;
+    --color-coklat-gelap-kopi : #663c28;
+    
+
+    /*
+     * token
+     * ini yang digunakan langsung di file css lain
+    */
+    --t-bg-dark-color : var(--color-hitam-pekat-arang);
+    --t-bg-bright-color : var(--color-putih-gading);
+    --t-bg-decor-white : var(--color-putih-abu-abu-hangat);
+    --t-bg-decor-brown : var(--color-coklat-tua);
+    --t-bg-decor-cream : var(--color-krem-pasir-hangat);
+    
+    --t-text-dark : var(--color-hitam-hangat-arang);
+    --t-text-dark-transparent : var(--color-hitam-hangat-arang-transparent);
+    --t-text-bright : var(--color-putih);
+    --t-text-bright-soft : var(--color-putih-lembut);
+    --t-text-grey : var(--color-abu-abu-arang_hangat);
+    --t-text-light-grey : var(--color-abu-abu-sedang-hangat);
+    --t-text-dark-brown : var(--color-coklat-tua);
+    --t-text-bright-transparent : var(--color-putih-gading-pucat);
+
+    --t-button-text-inactive : var(--color-putih-abu-abu-hangat);
+    --t-button-text-active : var(--color-putih-lembut);
+    
+    --t-status-active : var(--color-coklat-karamel);
+    --t-status-inactive : var(--color-coklat-gelap-kopi);
+}
+
+
 
 @media (prefers-color-scheme: dark) {
   :root {

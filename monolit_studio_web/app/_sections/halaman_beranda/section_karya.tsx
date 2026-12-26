@@ -2,6 +2,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import global_style from "@/design/global.module.css"
 import { CTA_Link_Button } from "@/component/component_button";
 
 
@@ -10,15 +11,15 @@ export default function Section_Karya() {
     return (
         <section className={styles.section_work__viewport}>
             
-            <div className={styles.section_work__container}>
+            <div className={global_style.all_section__container}>
                 
                 <div className={styles.section_work__header}>
                     
-                    <div className={styles.all_section__headline}>
-                        <p className={styles.all_section__headline_text}>
+                    <div className={global_style.all_section__headline}>
+                        <p className={global_style.all_section__headline_text}>
                             KARYA KAMI
                         </p>
-                        <span className={styles.all_section__accent_line} aria-hidden="true" ></span>
+                        <span className={global_style.all_section__accent_line} aria-hidden="true" ></span>
                     </div>
 
                     <div className={styles.section_work__header_row}>
@@ -48,7 +49,7 @@ export default function Section_Karya() {
                         <div className={styles.section_work__media}>
                             <img src="/other_pic/karya_1.png" className={styles.section_work__image} />
                         </div>
-                        <div className={styles.section_work__meta_group}>
+                        <div className={global_style.all_section__meta_group }>
                             <h3 className={styles.section_work__card_title}>
                                 Rumah Taman Kolam
                             </h3>
@@ -65,7 +66,7 @@ export default function Section_Karya() {
                         <div className={styles.section_work__media}>
                             <img src="/other_pic/karya_2.png" className={styles.section_work__image} />
                         </div>
-                        <div className={styles.section_work__meta_group}>
+                        <div className={global_style.all_section__meta_group }>
                             <h3 className={styles.section_work__card_title}>
                                 Rumah Taman Kolam
                             </h3>
@@ -82,7 +83,7 @@ export default function Section_Karya() {
                         <div className={styles.section_work__media}>
                             <img src="/other_pic/karya_3.png" className={styles.section_work__image} />
                         </div>
-                        <div className={styles.section_work__meta_group }>
+                        <div className={global_style.all_section__meta_group  }>
                             <h3 className={styles.section_work__card_title}>
                                 Rumah Taman Kolam
                             </h3>

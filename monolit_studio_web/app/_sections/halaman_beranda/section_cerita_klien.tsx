@@ -5,6 +5,7 @@
 */
 import styles from "@/design/halaman_beranda.module.css";
 import { Component_Circle_Arrow } from "@/component/component_arrow";
+import global_style from "@/design/global.module.css"
 // bawaan next
 import { useState } from "react";
 
@@ -69,19 +70,19 @@ export default function Section_Cerita_Klien() {
     if (!active_story) return null;
 
     return (
-        <section className={styles.section_story__viewport}>
-            <div className={styles.section_story__container}>
+        <section className={global_style.all_section__viewport_centered}>
+            <div className={global_style.all_section__container}>
                 
-                <div className={styles.all_section__headline}>
-                    <p className={styles.all_section__headline_text}>
+                <div className={global_style.all_section__headline}>
+                    <p className={global_style.all_section__headline_text}>
                         Cerita Klien
                     </p>
-                    <span className={styles.all_section__accent_line} aria-hidden="true" />
+                    <span className={global_style.all_section__accent_line} aria-hidden="true" />
                 </div>
 
-                <div className={styles.section_story__content}>
+                <div className={global_style.all_section__split_grid }>
                     
-                    <div className={styles.section_story__media}>
+                    <div className={global_style.all_section__media_landscape }>
                         {
                             active_story.image ? (
                                 <img
@@ -100,7 +101,7 @@ export default function Section_Cerita_Klien() {
 
                         <span className={styles.section_story__divider} aria-hidden="true" />
 
-                        <div className={styles.section_story__meta}>
+                        <div className={global_style.all_section__meta_group }>
                             <p className={styles.section_story__author}>Lorem ipsum</p>
                             <p className={styles.section_story__project}>Lorem ipsum</p>
                         </div>

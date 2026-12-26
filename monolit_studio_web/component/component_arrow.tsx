@@ -29,7 +29,7 @@ export function Component_Long_Arrow(props : SVGProps<SVGSVGElement>) {
                 strokeWidth="1.5"
                 strokeLinecap="butt"
                 strokeLinejoin="miter"
-                stroke-miterlimit="10"
+                strokeMiterlimit="10"
             />
         </svg>
     )

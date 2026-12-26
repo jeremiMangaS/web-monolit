@@ -3,6 +3,7 @@
  * kebutuhan import
 */
 import styles from "@/design/halaman_beranda.module.css";
+import global_style from "@/design/global.module.css"
 import { CTA_Link_Button } from "@/component/component_button";
 
 
@@ -14,11 +15,11 @@ export default function Section_Identitas() {
                 
                 <div className={styles.section_about__content}>
                     
-                    <div className={styles.all_section__headline}>
-                        <p className={styles.all_section__headline_text}>
+                    <div className={global_style.all_section__headline}>
+                        <p className={global_style.all_section__headline_text}>
                             TENTANG KAMI
                         </p>
-                        <span className={styles.all_section__accent_line} aria-hidden="true" />
+                        <span className={global_style.all_section__accent_line} aria-hidden="true" />
                     </div>
                     
                     <h2 className={styles.section_about__title}>

@@ -5,6 +5,7 @@
 */
 import styles from "@/design/halaman_beranda.module.css";
 import { CTA_Link_Button } from "@/component/component_button";
+import global_style from "@/design/global.module.css"
 // bawaan next/react
 import { useState } from "react";
 
@@ -48,14 +49,14 @@ export default function Section_Alur_Kerja() {
     const current = PROSES[activeIndex];
 
     return (
-        <section className={styles.section_process__viewport}>
-            <div className={styles.section_process__container}>
+        <section className={global_style.all_section__viewport_centered}>
+            <div className={global_style.all_section__container}>
                 <div className={styles.section_process__header}>
-                    <div className={styles.all_section__headline}>
-                        <p className={styles.all_section__headline_text}>
+                    <div className={global_style.all_section__headline}>
+                        <p className={global_style.all_section__headline_text}>
                             PROSES KAMI
                         </p>
-                        <span className={styles.all_section__accent_line} aria-hidden="true" />
+                        <span className={global_style.all_section__accent_line} aria-hidden="true" />
                     </div>
                     
                     <h2 className={styles.section_process__title}>
@@ -86,8 +87,8 @@ export default function Section_Alur_Kerja() {
                     })}
                 </div>
 
-                <div className={styles.section_process__panel} role="tabpanel">
-                    <div className={styles.section_process__media}>
+                <div className={global_style.all_section__split_grid } role="tabpanel">
+                    <div className={global_style.all_section__media_landscape }>
                         {current.image ? (
                             <img
                                 src={current.image}

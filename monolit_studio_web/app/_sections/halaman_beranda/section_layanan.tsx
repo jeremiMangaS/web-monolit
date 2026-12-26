@@ -5,7 +5,7 @@
 */
 import styles from "@/design/halaman_beranda.module.css";
 import { CTA_Link_Button } from "@/component/component_button";
-import { Component_Long_Arrow } from "@/component/component_arrow";
+import global_style from "@/design/global.module.css"
 // bawaan next/react
 import { useState } from "react";
 
@@ -45,19 +45,21 @@ export default function Section_Layanan() {
         <section className={styles.section_services__viewport}>
             <div className={styles.section_services__container}>
                 <div className={styles.section_services__nav_column}>
-                    <div className={styles.all_section__headline}>
-                        <p className={styles.all_section__headline_text}>
+                    <div className={global_style.all_section__headline}>
+                        <p className={global_style.all_section__headline_text}>
                             LAYANAN KAMI
                         </p>
-                        <span className={styles.all_section__accent_line} aria-hidden="true" />
+                        <span className={global_style.all_section__accent_line} aria-hidden="true" />
                     </div>
 
                     <ul className={styles.section_services__list} role="tablist">
+                        
                         { /* ambil key dan value dari list untuk di olah ... */
                             list_layanan.map((list_value, list_index) => {
                                 const isActive = list_index === active_index;
                                 return (
                                     <li key={list_value.id} className={styles.section_services__item}>
+                                        
                                         <button
                                             type="button"
                                             role="tab"
@@ -70,6 +72,7 @@ export default function Section_Layanan() {
                                         >
                                             {list_value.title}
                                         </button>
+                                        
                                     </li>
                                 );
                             })
@@ -89,9 +92,11 @@ export default function Section_Layanan() {
                     </div>
 
                     <div className={styles.section_services__detail}>
+                        
                         <h2 className={styles.section_services__detail_title}>
                             {active_layanan.title}
                         </h2>
+                        
                         <p className={styles.section_services__detail_desc}>
                             {active_layanan.desc}
                         </p>
